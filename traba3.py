@@ -1,0 +1,11 @@
+num = [10,5,20,15,25]
+print("la lista inicial es", num)
+num.append(30)
+print("la nueva lista es", num)
+num.remove(5)
+print("la nueva lista es", num)
+ultimo = num .pop()
+print("la nueva lista es", num)
+print(ultimo)
+num.sort()
+print("la lista final es", num)
